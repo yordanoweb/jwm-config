@@ -11,6 +11,7 @@ What `.jwmrc` needs, and where each file goes when reusing this config.
 | `jwm/autostart.sh` | `~/.config/jwm/` | Run by `.jwmrc` at startup |
 | `jwm/tile.sh` | `~/.config/jwm/` | Tiling, nudging, send to desktop. Executable |
 | `jwm/focus.sh` | `~/.config/jwm/` | Super+Tab previous window. Executable |
+| `jwm/brightness.sh` | `~/.config/jwm/` | Brightness keys. Executable |
 | `jwm/jwm-icon-paths` | `~/.config/jwm/` | Generates icon paths. Executable |
 | `jwm/gtk-theme.sh` | `~/.config/jwm/` | GTK theme, icons, font, cursor. Executable |
 | `jwm/rofi-powermenu` | `~/.config/jwm/` | Super+X. Executable |
@@ -30,6 +31,7 @@ mkdir -p ~/.config/jwm && cp -r jwm/. ~/.config/jwm/
 |---|---|---|
 | `~/.local/bin/look-centered` | Menu button, right-click, Super+O, Alt+F1 | Opens the Look launcher centered |
 | `~/.config/openbox/scripts/rofi-launcher` | Super+D | App launcher |
+| `~/.config/openbox/scripts/ob-volume` | Volume and mic keys | Volume control with notification |
 | `~/.config/openbox/themes/default/theme.bash` | `gtk-theme.sh` | Theme, icon, font and cursor names |
 | `~/.config/openbox/themes/default/rofi/` | launcher, power menu | `launcher.rasi`, `powermenu.rasi`, `confirm.rasi`, `shared/` |
 | `~/bin/environment.sh` | `autostart.sh` | Mouse speed, portals, clipboard, monitors, wallpaper |
@@ -50,6 +52,7 @@ mkdir -p ~/.config/jwm && cp -r jwm/. ~/.config/jwm/
 | Launchers and wallpaper | `rofi` `look-bin` (AUR, `lookapp`) `feh` |
 | Apps bound to keys | `ghostty` `thunar` `brave-bin` (AUR) `htop` `tmux` |
 | Power menu | `betterlockscreen` (AUR) `pulsemixer` `mpc` |
+| Volume and brightness keys | `pulsemixer` `brightnessctl` `dunst` |
 
 ## 4. Themes and fonts
 
