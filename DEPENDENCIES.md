@@ -10,6 +10,7 @@ What `.jwmrc` needs, and where each file goes when reusing this config.
 | `jwm/` | `~/.config/jwm/` | Currently a **copy**: re-copy after editing the repo |
 | `jwm/autostart.sh` | `~/.config/jwm/` | Run by `.jwmrc` at startup |
 | `jwm/tile.sh` | `~/.config/jwm/` | Tiling, nudging, send to desktop. Executable |
+| `jwm/focus.sh` | `~/.config/jwm/` | Super+Tab previous window. Executable |
 | `jwm/jwm-icon-paths` | `~/.config/jwm/` | Generates icon paths. Executable |
 | `jwm/gtk-theme.sh` | `~/.config/jwm/` | GTK theme, icons, font, cursor. Executable |
 | `jwm/rofi-powermenu` | `~/.config/jwm/` | Super+X. Executable |

@@ -167,6 +167,7 @@
     <Key key="Escape">escape</Key>
 
     <Key mask="A" key="Tab">nextstacked</Key>
+    <Key mask="4" key="Tab">exec:$HOME/.config/jwm/focus.sh prev</Key>
     <Key mask="4" key="q">close</Key>
     <Key mask="4" key="c">close</Key>
     <Key mask="4" key="#">desktop#</Key>

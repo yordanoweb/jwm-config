@@ -26,6 +26,9 @@ echo "us-altgr-intl" > "${XDG_RUNTIME_DIR:-/tmp}/keyboard-layout.state"
 # GTK theme, icons, font and cursor from the Openbox theme
 "$HOME/.config/jwm/gtk-theme.sh" &
 
+# Focus history for Super+Tab
+"$HOME/.config/jwm/focus.sh" watch &
+
 run "xsetroot -cursor_name left_ptr"
 run "lookapp --hidden"
 run "sxhkd -c ~/.config/jwm/sxhkd/sxhkdrc "
