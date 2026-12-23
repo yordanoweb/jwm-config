@@ -1,0 +1,232 @@
+<?xml version="1.0"?>
+<JWM>
+  <StartupCommand>sh ~/.config/jwm/autostart.sh</StartupCommand>
+  <!-- JWM repaints the background on restart; put the wallpapers back (same as ~/bin/environment.sh) -->
+  <RestartCommand>feh --no-fehbg --bg-fill '/home/yordano/Pictures/wallpapers/bible/1129786.jpg' --bg-fill '/home/yordano/Pictures/wallpapers/bible/2366150.jpg'</RestartCommand>
+
+    <!-- Right-click on the desktop opens Look. -->
+    <Mouse context="root" button="3">exec:$HOME/.local/bin/look-centered</Mouse>
+
+    <!-- Options for program groups. -->
+    <Group>
+        <Option>tiled</Option>
+        <Option>aerosnap</Option>
+    </Group>
+    <Group>
+        <Class>Pidgin</Class>
+        <Option>sticky</Option>
+    </Group>
+    <Group>
+        <Name>xterm</Name>
+        <Option>vmax</Option>
+    </Group>
+    <Group>
+        <Name>xclock</Name>
+        <Option>drag</Option>
+        <Option>notitle</Option>
+    </Group>
+
+    <!-- Tray at the bottom. -->
+    <Tray x="0" y="-1" height="38" autohide="off">
+
+        <TrayButton label="Menu">exec:$HOME/.local/bin/look-centered</TrayButton>
+        <Spacer width="5"/>
+        <TrayButton label="_">showdesktop</TrayButton>
+        <Spacer width="2"/>
+
+        <TrayButton label=" 1 ">exec:wmctrl -s 0</TrayButton>
+        <Spacer width="7"/>
+        <TrayButton label=" 2 ">exec:wmctrl -s 1</TrayButton>
+        <Spacer width="7"/>
+        <TrayButton label=" 3 ">exec:wmctrl -s 2</TrayButton>
+        <Spacer width="7"/>
+        <TrayButton label=" 4 ">exec:wmctrl -s 3</TrayButton>
+        <Spacer width="7"/>
+        <TrayButton label=" 5 ">exec:wmctrl -s 4</TrayButton>
+        <Spacer width="7"/>
+        <TrayButton label=" 6 ">exec:wmctrl -s 5</TrayButton>
+        <Spacer width="5"/>
+
+        <TaskList maxwidth="256"/>
+
+        <Dock/>
+        <Spacer width="10"/>
+        <Clock format="%b %a/%d %H:%M:%S"><Button mask="123">exec:xclock</Button></Clock>
+        <Spacer width="10"/>
+
+    </Tray>
+
+    <!-- Visual Styles -->
+    <WindowStyle>
+        <Font>Noto NotoSans-11:bold</Font>
+        <Width>4</Width>
+        <Height>32</Height>
+        <Corner>3</Corner>
+        <Foreground>#FFFFFF</Foreground>
+        <Background>#555555</Background>
+        <Outline>#000000</Outline>
+        <Opacity>1</Opacity>
+        <Active>
+            <Foreground>#FFFFFF</Foreground>
+            <Background>#404552</Background>
+            <Outline>#000000</Outline>
+            <Opacity>1</Opacity>
+        </Active>
+    </WindowStyle>
+    <TrayStyle group="true" list="all">
+        <Font>Terminess Nerd Font-12</Font>
+        <Background>#383c4a</Background>
+        <Foreground>#FFFFFF</Foreground>
+        <Outline>#000000</Outline>
+        <Opacity>0.9</Opacity>
+    </TrayStyle>
+    <TaskListStyle>
+      <Font>Terminess Nerd Font-12</Font>
+      <Active>
+        <Foreground>#FFFFFF</Foreground>
+        <Background>#555555</Background>
+      </Active>
+      <Foreground>#FFFFFF</Foreground>
+      <Background>#333333</Background>
+    </TaskListStyle>
+    <ClockStyle>
+        <Font>Terminess Nerd Font-12</Font>
+    </ClockStyle>
+    <PagerStyle>
+        <Font>Terminess Nerd Font-12</Font>
+        <Outline>#000000</Outline>
+        <Foreground>#555555</Foreground>
+        <Background>#333333</Background>
+        <Text>#FFFFFF</Text>
+        <Active>
+            <Foreground>#0077CC</Foreground>
+            <Background>#004488</Background>
+        </Active>
+    </PagerStyle>
+    <MenuStyle>
+        <Font>NotoSans-11</Font>
+        <Foreground>#FFFFFF</Foreground>
+        <Background>#333333</Background>
+        <Outline>#000000</Outline>
+        <Active>
+            <Foreground>#FFFFFF</Foreground>
+            <Background>#5294e2</Background>
+        </Active>
+        <Opacity>0.9</Opacity>
+    </MenuStyle>
+    <PopupStyle>
+        <Font>NotoSans-11</Font>
+        <Foreground>#000000</Foreground>
+        <Background>#999999</Background>
+    </PopupStyle>
+
+    <!-- Path where icons can be found.
+         IconPath can be listed multiple times to allow searching
+         for icons in multiple paths.
+      -->
+   
+	<Include>exec:$HOME/.config/jwm/jwm-icon-paths</Include>
+    <!-- Virtual Desktops -->
+    <!-- Desktop tags can be contained within Desktops for desktop names. -->
+    <Desktops width="6" height="1">
+        <!-- Default background. Note that a Background tag can be
+              contained within a Desktop tag to give a specific background
+              for that desktop.
+         -->
+        <Background type="solid">#111111</Background>
+    </Desktops>
+
+    <!-- Double click speed (in milliseconds) -->
+    <DoubleClickSpeed>400</DoubleClickSpeed>
+
+    <!-- Double click delta (in pixels) -->
+    <DoubleClickDelta>2</DoubleClickDelta>
+
+    <!-- The focus model (sloppy or click) -->
+    <FocusModel>sloppy</FocusModel>
+
+    <!-- The snap mode (none, screen, or border) -->
+    <SnapMode distance="50">border</SnapMode>
+
+    <!-- The move mode (outline or opaque) -->
+    <MoveMode>opaque</MoveMode>
+
+    <!-- The resize mode (outline or opaque) -->
+    <ResizeMode>opaque</ResizeMode>
+
+    <!-- Key bindings -->
+    <Key key="Up">up</Key>
+    <Key key="Down">down</Key>
+    <Key key="Right">right</Key>
+    <Key key="Left">left</Key>
+    <Key key="h">left</Key>
+    <Key key="j">down</Key>
+    <Key key="k">up</Key>
+    <Key key="l">right</Key>
+    <Key key="Return">select</Key>
+    <Key key="Escape">escape</Key>
+
+    <Key mask="A" key="Tab">nextstacked</Key>
+    <Key mask="4" key="q">close</Key>
+    <Key mask="4" key="c">close</Key>
+    <Key mask="4" key="#">desktop#</Key>
+    <Key mask="A" key="F1">exec:$HOME/.local/bin/look-centered</Key>
+    <Key mask="4" key="o">exec:$HOME/.local/bin/look-centered</Key>
+    <Key mask="A" key="F2">window</Key>
+    <Key mask="A" key="F10">maximize</Key>
+    <Key mask="CA" key="Right">rdesktop</Key>
+    <Key mask="CA" key="Left">ldesktop</Key>
+    <Key mask="A" key="Up">udesktop</Key>
+    <Key mask="A" key="Down">ddesktop</Key>
+
+    <Key mask="CA" key="t">exec:ghostty</Key>
+    <Key mask="4" key="t">exec:ghostty</Key>
+    <Key mask="4" key="f">exec:thunar</Key>
+    <Key mask="4" key="w">exec:brave</Key>
+    <Key mask="4S" key="r">exec:jwm -restart</Key>
+    <Key mask="4" key="x">exec:$HOME/.config/jwm/rofi-powermenu</Key>
+    <Key mask="4" key="F2">exec:$HOME/bin/alternate_xkb_layout</Key>
+    <Key mask="4S" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher</Key>
+    <Key mask="4" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher</Key>
+    <Key mask="4S" key="Return">exec:thunar</Key>
+    <Key mask="CS" key="Escape">exec:ghostty -e htop</Key>
+    <Key mask="4S" key="s">exec:pkill -USR1 -x sxhkd</Key>
+
+    <!-- Tiling, same keys as Openbox -->
+    <Key mask="4" key="Left">exec:$HOME/.config/jwm/tile.sh left</Key>
+    <Key mask="4" key="Right">exec:$HOME/.config/jwm/tile.sh right</Key>
+    <Key mask="4" key="Up">exec:$HOME/.config/jwm/tile.sh big</Key>
+    <Key mask="4" key="Down">exec:$HOME/.config/jwm/tile.sh center</Key>
+    <Key mask="4S" key="Up">exec:$HOME/.config/jwm/tile.sh top</Key>
+    <Key mask="4S" key="Down">exec:$HOME/.config/jwm/tile.sh bottom</Key>
+    <Key mask="4" key="k">exec:$HOME/.config/jwm/tile.sh move-tr</Key>
+    <Key mask="4" key="h">exec:$HOME/.config/jwm/tile.sh move-tl</Key>
+    <Key mask="4" key="j">exec:$HOME/.config/jwm/tile.sh move-bl</Key>
+    <Key mask="4" key="l">exec:$HOME/.config/jwm/tile.sh move-br</Key>
+    <Key mask="4S" key="k">exec:$HOME/.config/jwm/tile.sh tr</Key>
+    <Key mask="4S" key="h">exec:$HOME/.config/jwm/tile.sh tl</Key>
+    <Key mask="4S" key="j">exec:$HOME/.config/jwm/tile.sh bl</Key>
+    <Key mask="4S" key="l">exec:$HOME/.config/jwm/tile.sh br</Key>
+    <Key mask="4" key="KP_1">exec:$HOME/.config/jwm/tile.sh bl</Key>
+    <Key mask="4" key="KP_2">exec:$HOME/.config/jwm/tile.sh bottom</Key>
+    <Key mask="4" key="KP_3">exec:$HOME/.config/jwm/tile.sh br</Key>
+    <Key mask="4" key="KP_4">exec:$HOME/.config/jwm/tile.sh half-left</Key>
+    <Key mask="4" key="KP_5">exec:$HOME/.config/jwm/tile.sh max</Key>
+    <Key mask="4" key="KP_6">exec:$HOME/.config/jwm/tile.sh half-right</Key>
+    <Key mask="4" key="KP_7">exec:$HOME/.config/jwm/tile.sh tl</Key>
+    <Key mask="4" key="KP_8">exec:$HOME/.config/jwm/tile.sh top</Key>
+    <Key mask="4" key="KP_9">exec:$HOME/.config/jwm/tile.sh tr</Key>
+    <Key mask="4A" key="Left">exec:$HOME/.config/jwm/tile.sh nudge left</Key>
+    <Key mask="4A" key="Right">exec:$HOME/.config/jwm/tile.sh nudge right</Key>
+    <Key mask="4A" key="Up">exec:$HOME/.config/jwm/tile.sh nudge up</Key>
+    <Key mask="4A" key="Down">exec:$HOME/.config/jwm/tile.sh nudge down</Key>
+    <Key mask="4S" key="Left">exec:$HOME/.config/jwm/tile.sh send prev</Key>
+    <Key mask="4S" key="Right">exec:$HOME/.config/jwm/tile.sh send next</Key>
+    <Key mask="4S" key="1">exec:$HOME/.config/jwm/tile.sh send 1</Key>
+    <Key mask="4S" key="2">exec:$HOME/.config/jwm/tile.sh send 2</Key>
+    <Key mask="4S" key="3">exec:$HOME/.config/jwm/tile.sh send 3</Key>
+    <Key mask="4S" key="4">exec:$HOME/.config/jwm/tile.sh send 4</Key>
+    <Key mask="4S" key="5">exec:$HOME/.config/jwm/tile.sh send 5</Key>
+    <Key mask="4S" key="6">exec:$HOME/.config/jwm/tile.sh send 6</Key>
+
+</JWM>
