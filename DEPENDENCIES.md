@@ -59,7 +59,7 @@ mkdir -p ~/.config/jwm && cp -r jwm/. ~/.config/jwm/
 | Item | Name |
 |---|---|
 | GTK theme | Arc-Dark |
-| Icon theme | Zafiro |
+| Icon theme | Win11-Dark (`archcraft-icons-win11`) |
 | Cursor theme | Qogirr |
 | Fonts | Noto Sans, Terminess Nerd Font |
 
