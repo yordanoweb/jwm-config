@@ -23,6 +23,11 @@ echo "us-altgr-intl" > "${XDG_RUNTIME_DIR:-/tmp}/keyboard-layout.state"
 # Defaults shared with the other window managers
 "$HOME/bin/environment.sh"
 
+# JWM opens new windows on the monitor under the pointer: center it on the
+# primary one (environment.sh delays ghostty, so this runs first)
+xrandr --query | sed -nE 's|.* primary ([0-9]+)x([0-9]+)\+([0-9]+)\+([0-9]+).*|\1 \2 \3 \4|p' |
+    { read -r w h x y && xdotool mousemove $((x + w / 2)) $((y + h / 2)); }
+
 # GTK theme, icons, font and cursor from the Openbox theme
 "$HOME/.config/jwm/gtk-theme.sh" &
 
