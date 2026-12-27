@@ -188,8 +188,8 @@
     <Key mask="4S" key="r">exec:jwm -restart</Key>
     <Key mask="4" key="x">exec:$HOME/.config/jwm/rofi-powermenu</Key>
     <Key mask="4" key="F2">exec:$HOME/bin/alternate_xkb_layout</Key>
-    <Key mask="4S" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher -theme-str 'element-icon { size: 48px; }'</Key>
-    <Key mask="4" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher -theme-str 'element-icon { size: 48px; }'</Key>
+    <Key mask="4S" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher -theme-str 'element-icon { size: 48px; }' -theme-str 'window { background-color: #1E2128B3; } element normal.normal, element alternate.normal { background-color: transparent; }'</Key>
+    <Key mask="4" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher -theme-str 'element-icon { size: 48px; }' -theme-str 'window { background-color: #1E2128B3; } element normal.normal, element alternate.normal { background-color: transparent; }'</Key>
     <Key mask="4S" key="Return">exec:thunar</Key>
     <Key mask="CS" key="Escape">exec:ghostty -e htop</Key>
     <Key mask="4S" key="s">exec:pkill -USR1 -x sxhkd</Key>
