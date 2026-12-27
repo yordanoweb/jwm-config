@@ -48,7 +48,7 @@ mkdir -p ~/.config/jwm && cp -r jwm/. ~/.config/jwm/
 | Window manager | `jwm` |
 | Window control | `wmctrl` `xdotool` `xorg-xprop` `xorg-xrandr` |
 | X settings and input | `xorg-xsetroot` `xorg-setxkbmap` `xorg-xinput` `xsettingsd` `numlockx` |
-| Desktop services | `picom` (provides `compton`) `sxhkd` `network-manager-applet` `xfce4-power-manager` `xfce4-notifyd` `dunst` (`dunstify`) `parcellite` `xdg-desktop-portal` `xdg-desktop-portal-gtk` |
+| Desktop services | `picom` (provides `compton`) `sxhkd` `network-manager-applet` `xfce4-power-manager` `xfce4-notifyd` `dunst` (`dunstify`) `parcellite` `xdg-desktop-portal` `xdg-desktop-portal-gtk` `librsvg` |
 | Launchers and wallpaper | `rofi` `look-bin` (AUR, `lookapp`) `feh` |
 | Apps bound to keys | `ghostty` `thunar` `brave-bin` (AUR) `htop` `tmux` |
 | Power menu | `betterlockscreen` (AUR) `pulsemixer` `mpc` |
