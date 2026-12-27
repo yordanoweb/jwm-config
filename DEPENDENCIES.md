@@ -12,6 +12,7 @@ What `.jwmrc` needs, and where each file goes when reusing this config.
 | `jwm/tile.sh` | `~/.config/jwm/` | Tiling, nudging, send to desktop. Executable |
 | `jwm/focus.sh` | `~/.config/jwm/` | Super+Tab previous window. Executable |
 | `jwm/brightness.sh` | `~/.config/jwm/` | Brightness keys. Executable |
+| `jwm/battery.py` | `~/.config/jwm/` | Battery and free memory in the tray. Executable |
 | `jwm/jwm-icon-paths` | `~/.config/jwm/` | Generates icon paths. Executable |
 | `jwm/gtk-theme.sh` | `~/.config/jwm/` | GTK theme, icons, font, cursor. Executable |
 | `jwm/rofi-powermenu` | `~/.config/jwm/` | Super+X. Executable |
@@ -36,6 +37,7 @@ mkdir -p ~/.config/jwm && cp -r jwm/. ~/.config/jwm/
 | `~/.config/openbox/themes/default/rofi/` | launcher, power menu | `launcher.rasi`, `powermenu.rasi`, `confirm.rasi`, `shared/` |
 | `~/bin/environment.sh` | `autostart.sh` | Mouse speed, portals, clipboard, monitors, wallpaper |
 | `~/bin/alternate_xkb_layout` | Super+F2 | Toggle US-intl / Brazilian keyboard |
+| `~/bin/get_battery_percent.py` | `battery.py` | Prints the battery percentage |
 | `~/.screenlayout/my-layout.sh` | `environment.sh` | Monitor layout |
 | `~/bin/tmux_wins` | `environment.sh` | Startup terminal session |
 | `~/.gtkrc-2.0` | `jwm-icon-paths` | Current icon theme |
@@ -53,6 +55,7 @@ mkdir -p ~/.config/jwm && cp -r jwm/. ~/.config/jwm/
 | Apps bound to keys | `ghostty` `thunar` `brave-bin` (AUR) `htop` `tmux` |
 | Power menu | `betterlockscreen` (AUR) `pulsemixer` `mpc` |
 | Volume and brightness keys | `pulsemixer` `brightnessctl` `dunst` |
+| Tray battery and memory text | `python` `tk` `python-psutil` |
 
 ## 4. Themes and fonts
 
