@@ -187,6 +187,7 @@
     <Key mask="4" key="t">exec:ghostty</Key>
     <Key mask="4" key="f">exec:thunar</Key>
     <Key mask="4" key="w">exec:brave</Key>
+    <Key mask="4S" key="w">exec:rofi -show window -theme $HOME/.config/openbox/themes/default/rofi/launcher.rasi -theme-str 'element-icon { size: 40px; }' -theme-str 'window { background-color: #1E2128B3; } element normal.normal, element alternate.normal { background-color: transparent; }'</Key>
     <Key mask="4S" key="r">exec:jwm -restart</Key>
     <Key mask="4" key="x">exec:$HOME/.config/jwm/rofi-powermenu</Key>
     <Key mask="4" key="F2">exec:$HOME/bin/alternate_xkb_layout</Key>
