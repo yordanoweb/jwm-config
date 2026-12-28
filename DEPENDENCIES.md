@@ -12,7 +12,7 @@ What `.jwmrc` needs, and where each file goes when reusing this config.
 | `jwm/tile.sh` | `~/.config/jwm/` | Tiling, nudging, send to desktop. Executable |
 | `jwm/focus.sh` | `~/.config/jwm/` | Super+Tab previous window. Executable |
 | `jwm/brightness.sh` | `~/.config/jwm/` | Brightness keys. Executable |
-| `jwm/battery.py` | `~/.config/jwm/` | Battery and free memory in the tray. Executable |
+| `jwm/battery.py` | `~/.config/jwm/` | Battery and used/total memory in the tray. Executable |
 | `jwm/jwm-icon-paths` | `~/.config/jwm/` | Generates icon paths. Executable |
 | `jwm/gtk-theme.sh` | `~/.config/jwm/` | GTK theme, icons, font, cursor. Executable |
 | `jwm/rofi-powermenu` | `~/.config/jwm/` | Super+X. Executable |

@@ -52,7 +52,7 @@
 
         <Dock/>
         <Spacer width="10"/>
-        <Swallow name="jwmbattery" width="180">$HOME/.config/jwm/battery.py</Swallow>
+        <Swallow name="jwmbattery" width="220">$HOME/.config/jwm/battery.py</Swallow>
         <Spacer width="10"/>
         <Clock format="%b %a/%d %H:%M:%S"><Button mask="123">exec:xclock</Button></Clock>
         <Spacer width="10"/>

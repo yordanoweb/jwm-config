@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Plain-text battery and free memory, swallowed by the JWM tray."""
+"""Plain-text battery and used/total memory, swallowed by the JWM tray."""
 import os
 import subprocess
 import tkinter as tk
@@ -27,8 +27,10 @@ def update():
         text = f"Bat: {round(float(out))}%"
     except (OSError, ValueError, subprocess.TimeoutExpired):
         text = "Bat: N/A"
-    free = psutil.virtual_memory().available / 1024**3
-    label.config(text=f"{text}  Mem: {free:.1f}G")
+    mem = psutil.virtual_memory()
+    used = (mem.total - mem.available) / 1024**3
+    total = mem.total / 1024**3
+    label.config(text=f"{text}  Mem: {used:.1f}/{total:.1f}G")
     root.after(INTERVAL_MS, update)
 
 
