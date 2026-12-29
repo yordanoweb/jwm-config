@@ -3,6 +3,7 @@
 # Usage: tile.sh <action>          (see the case statement below)
 #        tile.sh send <next|prev|N>
 #        tile.sh nudge <left|right|up|down>
+#        tile.sh resize <left|right|up|down>
 
 # Gaps, matching the Openbox <margins> (no top panel in JWM)
 GAP_TOP=10 GAP_BOTTOM=10 GAP_LEFT=10 GAP_RIGHT=10
@@ -35,6 +36,22 @@ if [[ $1 == nudge ]]; then
     eval "$(xdotool getwindowgeometry --shell "$win")"
     read -r fl ft < <(xprop -id "$win" _NET_FRAME_EXTENTS | awk -F'[=,]' '{print $2+0, $4+0}')
     wmctrl -i -r "$win" -e "1,$((X - fl + dx)),$((Y - ft + dy)),$WIDTH,$HEIGHT"
+    exit
+fi
+
+# Resize by 10px keeping the top-left corner: right/down grow, left/up shrink
+if [[ $1 == resize ]]; then
+    case $2 in
+        left)  dw=-10 dh=0 ;;
+        right) dw=10 dh=0 ;;
+        up)    dw=0 dh=-10 ;;
+        down)  dw=0 dh=10 ;;
+        *)     exit 1 ;;
+    esac
+    eval "$(xdotool getwindowgeometry --shell "$win")"
+    read -r fl ft < <(xprop -id "$win" _NET_FRAME_EXTENTS | awk -F'[=,]' '{print $2+0, $4+0}')
+    w=$((WIDTH + dw)) h=$((HEIGHT + dh))
+    wmctrl -i -r "$win" -e "1,$((X - fl)),$((Y - ft)),$((w > 100 ? w : 100)),$((h > 100 ? h : 100))"
     exit
 fi
 

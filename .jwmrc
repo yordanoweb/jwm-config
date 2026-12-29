@@ -235,6 +235,10 @@
     <Key mask="4A" key="Right">exec:$HOME/.config/jwm/tile.sh nudge right</Key>
     <Key mask="4A" key="Up">exec:$HOME/.config/jwm/tile.sh nudge up</Key>
     <Key mask="4A" key="Down">exec:$HOME/.config/jwm/tile.sh nudge down</Key>
+    <Key mask="4C" key="Left">exec:$HOME/.config/jwm/tile.sh resize left</Key>
+    <Key mask="4C" key="Right">exec:$HOME/.config/jwm/tile.sh resize right</Key>
+    <Key mask="4C" key="Up">exec:$HOME/.config/jwm/tile.sh resize up</Key>
+    <Key mask="4C" key="Down">exec:$HOME/.config/jwm/tile.sh resize down</Key>
     <Key mask="4S" key="Left">exec:$HOME/.config/jwm/tile.sh send prev</Key>
     <Key mask="4S" key="Right">exec:$HOME/.config/jwm/tile.sh send next</Key>
     <Key mask="4S" key="1">exec:$HOME/.config/jwm/tile.sh send 1</Key>
