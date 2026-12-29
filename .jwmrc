@@ -195,6 +195,7 @@
     <Key mask="4" key="d">exec:$HOME/.config/openbox/scripts/rofi-launcher -theme-str 'element-icon { size: 40px; }' -theme-str 'window { background-color: #1E2128B3; } element normal.normal, element alternate.normal { background-color: transparent; }'</Key>
     <Key mask="4S" key="Return">exec:thunar</Key>
     <Key mask="CS" key="Escape">exec:ghostty -e htop</Key>
+    <Key mask="4" key="s">exec:$HOME/.config/openbox/scripts/rofi-screenshot</Key>
     <Key mask="4S" key="s">exec:pkill -USR1 -x sxhkd</Key>
 
     <!-- Volume and brightness, same keys as Openbox -->
